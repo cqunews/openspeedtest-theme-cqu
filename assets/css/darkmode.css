@@ -1,5 +1,11 @@
 body {
   background-color: #181818;
+  color: #f4f7fb;
+  --background-overlay: rgba(0, 0, 0, 0.48);
+}
+.Credits,
+.Credits a:not(:hover) {
+  color: #eee;
 }
 #ipDesk {
   fill: aliceblue;
@@ -7,9 +13,6 @@ body {
 
 .oDoLive-Speed {
   fill: #ffffff;
-}
-.oDoLive-Status {
-  fill: aliceblue;
 }
 #ipMob {
   fill: aliceblue;

@@ -1,50 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
-  <title>SpeedTest by OpenSpeedTest™</title>
-  <meta name="description"
-    content="Test your network speed now. HTML5 Network Performance Estimation Tool. Self-Hosted SpeedTest by OpenSpeedTest™"/>
+  <meta charset="UTF-8">
+  <title>校园内网测速</title>
+  <meta name="description" content="测试当前设备到校园内网测速服务器的下载速度、上传速度、延迟和抖动。">
   <link href="assets/css/app.css" rel="stylesheet" type="text/css" />
   <script> window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches&&(document.head.innerHTML+='<link id="darkmode" rel="stylesheet" href="assets/css/darkmode.css" type="text/css"/>');function getCookieValue(b,a){return(a=document.cookie.match("(^|;)\\s*"+b+"\\s*=\\s*([^;]+)"))?a.pop():""}if("light"===getCookieValue("mode")){var darkStyle=document.getElementById("darkmode");darkStyle&&darkStyle.parentNode.removeChild(darkStyle)}; </script>
-  <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta property="og:image" content="assets/images/img.png" />
-  <link rel='canonical' href='https://openspeedtest.com'/>
-  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/icons/apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/icons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="assets/images/icons/favicon-16x16.png">
-  <link rel="manifest" href="assets/images/icons/site.webmanifest">
-  <link rel="mask-icon" href="assets/images/icons/safari-pinned-tab.svg" color="#5bbad5">
-  <link rel="shortcut icon" href="assets/images/icons/favicon.ico">
-  <meta name="msapplication-TileColor" content="#ffc40d">
-  <meta name="msapplication-config" content="assets/images/icons/browserconfig.xml">
-  <meta name="theme-color" content="#ffffff">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
 </head>
 <body>
   <script type="text/javascript">
-/*
-     Official Website : https://OpenSpeedTest.COM | Email: support@openspeedtest.com
-     Developed by : Vishnu | https://Vishnu.Pro | Email : me@vishnu.pro 
-            
-     HTML5 Network Performance Estimation Tool -> [JS,XHR,SVG,HTML,CSS]
-     Started in 2011 and Moved to OpenSpeedTest.COM, Dedicated Project/Domain Name in 2013.
-     SpeedTest Script -> 2013 -> Beta | 2015 -> V1 | 2019 ->V2 | 2020 V2.1 | 2021 V2.12 | 2022 V2.5 & 2.5.3
-     Self-Hosted OpenSpeedTest-Server (iFrame/Nginx) -> 2014. (Managed SelfHosted SpeedTesT Widget)
-     OpenSpeedTest-Server (On-premises) (Fully SelfHosted Apps)
-     [OpenSpeedTest-Server Docker Image] -> V1 2019 | V2 2020 | V2.1 2021 | V2.2 & 2.2.2 2022
-     [Node.js/Electron JS  OpenSpeedTest-Server Desktop Apps] -> 2020 V1 | 2021 V2 & V2.1 | 2.1.1 to 2.1.8 2022
-     [Ionic Android and iOS OpenSpeedTest-Server Mobile Apps] V1.2 to 1.5 2022 
-
-     Download Now -> https://go.openspeedtest.com/Server
-
-     Like this Project? Please Donate NOW & Keep us Alive -> https://go.openspeedtest.com/Donate
-
-     Speed Test by OpenSpeedTest™️ is Free and Open-Source Software (FOSS) with MIT License.
-     Read full license terms @ http://go.openspeedtest.com/License
-
-     If you have any Questions, ideas or Comments Please Send it via -> https://go.openspeedtest.com/SendMessage
-*/
+/* Derived from https://github.com/openspeedtest/Speed-Test (MIT; see License.md). */
 
      // Add or Remove Server --> Automatically choose the one with the least latency
     var openSpeedTestServerList = [
@@ -127,40 +94,28 @@
     // "Run" will not work if you are already using 'selectTest' "Test" or "T" Keyword.
 
  
-function ostOnload() {
-      console.log("OpenSpeedTest.com V2.5.4 Loaded!")
-      console.log("Now Press the Start Button or HIT Enter.")
-      console.log("The secret to living happy is giving happiness. Have a wonderful day.")
-      
-    }
-  
-  var openChannel = "dev";
-
+    var openChannel = "dev";
   </script>
 
-<!--
-Speed Test by OpenSpeedTest™️ is Free and Open-Source Software with MIT License.
-
-You can play with the CSS, HTML & SVG files to change the colors or add your support desk info to this page.
-Also, you can add your company logo anywhere on this page. It's FOSS. You can do whatever you see fit.
-
-If you like to make any other modification to this application or need a custom deployment for your organization, 
-please get in touch with support@openspeedtest.com.
--->
-
-  <div id="loading_app" class="spinner">
-    <div class="bounce1"></div>
-    <div class="bounce2"></div>
-    <div class="bounce3"></div>
-  </div>
-  <object style="visibility:hidden" id="OpenSpeedTest-UI" data="assets/images/app.svg" type="image/svg+xml"></object>
- 
-  <div class="Credits">
-    <a href="https://openspeedtest.com?ref=Self-Hosted&Run">SpeedTest by OpenSpeedTest™</a> is a Free and <a href="https://github.com/openspeedtest/Speed-Test">Open-Source HTML5 Network Speed Test</a> Software.
-    <p style="font-size: 12px;">&copy; Copyright 2013-2024 OpenSpeedTest™ All Rights Reserved.</p>
-</div>
+  <header class="page-header">
+    <h1>校园内网测速</h1>
+  </header>
+  <main class="test-stage" aria-label="测速面板">
+    <div id="loading_app" class="spinner" role="status" aria-label="正在加载测速面板">
+      <div class="bounce1"></div>
+      <div class="bounce2"></div>
+      <div class="bounce3"></div>
+    </div>
+    <object id="OpenSpeedTest-UI" data="assets/images/app.svg" type="image/svg+xml" aria-label="测速面板"></object>
+  </main>
+  <p id="oDoLiveStatus" class="test-status" role="status"></p>
+  <footer class="Credits">
+    <p>本测试服务器位于重庆大学虎溪校园小剧场，上联出口1Gbps，用于测试您到校园内网服务器的访问速度。</p>
+    <p>本站由 重庆大学 学生新闻宣传记者团技术部 维护</p>
+    <p class="source-credit">上游源码：<a href="https://github.com/openspeedtest/Speed-Test">OpenSpeedTest</a> · <a href="License.md">MIT 许可证</a></p>
+  </footer>
   
-  <script src="assets/js/app-2.5.4.min.js"></script>
+  <script src="assets/js/app-2.5.4.js"></script>
   <script src="assets/js/darkmode.js"></script>
 
 </body>
