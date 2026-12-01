@@ -90,8 +90,8 @@
 			<text transform="translate(0 10.52)" class="rtext">延迟</text>
 		</g>
 	</symbol>
-	<symbol id="jitterRc3" viewBox="0 0 39.95 13.85">
-		<text class="rtext" transform="translate(0 9.64)">抖动</text>
+	<symbol id="jitterRc3" viewBox="0 0 28.43 13.85">
+		<text class="rtext" transform="translate(0 10.52)">抖动</text>
 	</symbol>
 	<symbol id="downResultC1" viewBox="0 0 53.35 39.8">
 		<text id="downResult" transform="translate(0 20.07)" class="rtextnum">---</text>
@@ -99,14 +99,14 @@
 	</symbol>
 	<symbol id="upResultC2" viewBox="0 0 53.35 39.8">
 		<text id="upRestxt" transform="translate(0 20.07)" class="rtextnum">---</text>
-		<text x="0" y="36.09" class="rtextmbms">Mbps</text>
+		<text x="0" y="35" class="rtextmbms">Mbps</text>
 	</symbol>
 	<symbol id="pingResultC3" viewBox="0 0 40.01 39.79">
 		<text transform="translate(0 20.07)" id="pingResult" class="rtextnum">--</text>
 		<text x="0" y="35" class="rtextmbms">ms</text>
 	</symbol>
 	<symbol id="jitterResultC3" viewBox="0 0 21.99 39.79">
-		<text id="jitterDesk" transform="translate(2.33 20.07)" class="rtextnum">--</text>
+		<text id="jitterDesk" x="0" y="20.07" class="rtextnum">--</text>
 		<text x="0" y="35" class="rtextmbms">ms</text>
 	</symbol>
 	<symbol style="fill: url(#gradient)" id="graphc1" viewBox="0 0 200 100">
@@ -220,7 +220,7 @@
 					<use xlink:href="#resultCard" class="Cards" x="307.4" y="31" width="278.1" height="85.5">
 						<title id="title1">下载速度是测速服务器向当前设备传输数据的速率。</title>
 					</use>
-					<use xlink:href="#resultCard" class="Cards" x="307.4" y="129.3" width="278.1" height="85.5">
+					<use xlink:href="#resultCard" class="Cards" x="307.4" y="129.75" width="278.1" height="85.5">
 						<title id="title1">上传速度是当前设备向测速服务器传输数据的速率。</title>
 					</use>
 					<use xlink:href="#resultCard" class="Cards" x="307.4" y="228.5" width="278.1" height="85.5">
@@ -232,23 +232,23 @@
 					<use class="oDo-Meter" xlink:href="#oDoMeter" x="10.28" y="36.11" width="273.94" height="245.39"></use>
 					<use xlink:href="#progressBar" x="1" y="295" width="293.53" height="18.38"></use>
 					<use id="progressStatus-Desk" class="intro-Progress" xlink:href="#introProgress" x="29" y="295" width="234" height="21"></use>
-					<use xlink:href="#downloadRc1" x="335.05" y="50.28" width="67" height="16">
+					<use xlink:href="#downloadRc1" x="363.75" y="50.28" width="66.93" height="13.85">
 						<title id="title1">下载速度以Mbps为单位。</title>
 					</use>
-					<use xlink:href="#uploadRc2" x="345.33" y="145.2" width="47" height="16">
+					<use xlink:href="#uploadRc2" x="363.75" y="149.03" width="46.73" height="13.85">
 						<title id="title1">上传速度以Mbps为单位。</title>
 					</use>
-					<use xlink:href="#pingSymbol" x="351.4" y="243.8" width="14.3" height="14.4"></use>
-					<use xlink:href="#pingSymbol" x="481.3" y="244.6" width="14.33" height="14.4"></use>
-					<use xlink:href="#pingRc3" x="367.01" y="244.68" width="28" height="16">
+					<use xlink:href="#pingSymbol" x="360.91" y="243.8" width="14.3" height="14.4"></use>
+					<use xlink:href="#pingSymbol" x="491.69" y="243.8" width="14.3" height="14.4"></use>
+					<use xlink:href="#pingRc3" x="377.21" y="245.88" width="28.43" height="13.85">
 						<title id="title1">延迟以ms为单位。</title>
 					</use>
-					<use xlink:href="#jitterRc3" x="495.61" y="246.3" width="39.95" height="13.85">
+					<use xlink:href="#jitterRc3" x="507.99" y="245.88" width="28.43" height="13.85">
 						<title id="title1">抖动以ms为单位。</title>
 					</use>
-					<use xlink:href="#upSymbol" class="Symbol" x="329" y="146.5" width="11.8" height="13.9"></use>
-					<use xlink:href="#downSymbol" class="Symbol" x="318.7" y="51.9" width="11.8" height="13.8"></use>
-					<use xlink:href="#graphc2" x="427.84" y="134" width="200" height="135">
+					<use xlink:href="#upSymbol" class="Symbol" x="347.4" y="150.65" width="11.8" height="13.8"></use>
+					<use xlink:href="#downSymbol" class="Symbol" x="347.4" y="51.9" width="11.8" height="13.8"></use>
+					<use xlink:href="#graphc2" x="427.84" y="133.75" width="200" height="135">
 						<title id="title1">实时上传速率曲线。</title>
 					</use>
 					<use xlink:href="#graphc1" x="427.84" y="35" width="200" height="135">
@@ -257,13 +257,13 @@
 					<use xlink:href="#downResultC1" x="298" y="67.21" width="200" height="45.1">
 						<title id="title1">本次下载速度。</title>
 					</use>
-					<use xlink:href="#upResultC2" x="298" y="162.13" width="200" height="45.1">
+					<use xlink:href="#upResultC2" x="298" y="165.96" width="200" height="45.1">
 						<title id="title1">本次上传速度。</title>
 					</use>
 					<use xlink:href="#pingResultC3" x="303.73" y="261.55" width="200" height="45.1">
 						<title id="title1">本次网络延迟。</title>
 					</use>
-					<use xlink:href="#jitterResultC3" x="420.04" y="262.17" width="200" height="45.1">
+					<use xlink:href="#jitterResultC3" x="424.30" y="261.55" width="200" height="45.1">
 						<title id="title1">本次延迟抖动。</title>
 					</use>
 				</g>
@@ -271,24 +271,24 @@
 					<use id="deskStart" class="deskStart" xlink:href="#mainGaugebg" x="10.28" y="36.11" width="273.94" height="245.39"></use>
 					<use xlink:href="#resultCard" class="Cards" x="307.4" y="31" width="278.1" height="85.5"></use>
 					<use xlink:href="#resultCard" class="Cards" x="307.4" y="228.5" width="278.1" height="85.5"></use>
-					<use xlink:href="#resultCard" class="Cards" x="307.4" y="129.3" width="278.1" height="85.5"></use>
-					<use xlink:href="#downloadRc1" x="335.05" y="50.28" width="67" height="16">
+					<use xlink:href="#resultCard" class="Cards" x="307.4" y="129.75" width="278.1" height="85.5"></use>
+					<use xlink:href="#downloadRc1" x="363.75" y="50.28" width="66.93" height="13.85">
 						<title id="title1">下载速度以Mbps为单位。</title>
 					</use>
-					<use xlink:href="#uploadRc2" x="345.33" y="145.2" width="47" height="16">
+					<use xlink:href="#uploadRc2" x="363.75" y="149.03" width="46.73" height="13.85">
 						<title id="title1">上传速度以Mbps为单位。</title>
 					</use>
-					<use xlink:href="#pingSymbol" x="351.4" y="243.8" width="14.3" height="14.4"></use>
-					<use xlink:href="#pingSymbol" x="481.3" y="244.6" width="14.33" height="14.4"></use>
-					<use xlink:href="#pingRc3" x="367.01" y="244.68" width="28" height="16">
+					<use xlink:href="#pingSymbol" x="360.91" y="243.8" width="14.3" height="14.4"></use>
+					<use xlink:href="#pingSymbol" x="491.69" y="243.8" width="14.3" height="14.4"></use>
+					<use xlink:href="#pingRc3" x="377.21" y="245.88" width="28.43" height="13.85">
 						<title id="title1">延迟以ms为单位。</title>
 					</use>
-					<use xlink:href="#jitterRc3" x="495.61" y="246.3" width="39.95" height="13.85">
+					<use xlink:href="#jitterRc3" x="507.99" y="245.88" width="28.43" height="13.85">
 						<title id="title1">抖动以ms为单位。</title>
 					</use>
-					<use xlink:href="#upSymbol" class="Symbol" x="329" y="146.5" width="11.8" height="13.9"></use>
-					<use xlink:href="#downSymbol" class="Symbol" x="318.7" y="51.9" width="11.8" height="13.8"></use>
-					<use xlink:href="#graphc2" x="427.84" y="134" width="200" height="135">
+					<use xlink:href="#upSymbol" class="Symbol" x="347.4" y="150.65" width="11.8" height="13.8"></use>
+					<use xlink:href="#downSymbol" class="Symbol" x="347.4" y="51.9" width="11.8" height="13.8"></use>
+					<use xlink:href="#graphc2" x="427.84" y="133.75" width="200" height="135">
 						<title id="title1">实时上传速率曲线。</title>
 					</use>
 					<use xlink:href="#graphc1" x="427.84" y="35" width="200" height="135">
@@ -297,13 +297,13 @@
 					<use xlink:href="#downResultC1" x="298" y="67.21" width="200" height="45.1">
 						<title id="title1">本次下载速度。</title>
 					</use>
-					<use xlink:href="#upResultC2" x="298" y="162.13" width="200" height="45.1">
+					<use xlink:href="#upResultC2" x="298" y="165.96" width="200" height="45.1">
 						<title id="title1">本次上传速度。</title>
 					</use>
 					<use xlink:href="#pingResultC3" x="303.73" y="261.55" width="200" height="45.1">
 						<title id="title1">本次网络延迟。</title>
 					</use>
-					<use xlink:href="#jitterResultC3" x="420.04" y="262.17" width="200" height="45.1">
+					<use xlink:href="#jitterResultC3" x="424.30" y="261.55" width="200" height="45.1">
 						<title id="title1">本次延迟抖动。</title>
 					</use>
 					<use id="nightmode"  class="darkmode" onclick="toggleSkin()" xlink:href="#dark" x="10" y="25" width="30" height="30"></use>
