@@ -82,6 +82,36 @@ body::before {
   visibility: hidden;
 }
 
+.site-switch {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.5rem 0;
+}
+
+.site-switch a {
+  flex: 1;
+  max-width: 5rem;
+  padding: 0.55rem 0.45rem;
+  border: 1px solid #1a63a5;
+  border-radius: 0.5rem;
+  background: #14558f;
+  color: #fff;
+  font-size: 0.875rem;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-switch a:hover {
+  background: #103e69;
+}
+
+.site-switch a:focus-visible {
+  outline: 2px solid #30b4ff;
+  outline-offset: 2px;
+}
+
 .test-status {
   min-height: 1.5em;
   margin: 0 1rem 0.35rem;

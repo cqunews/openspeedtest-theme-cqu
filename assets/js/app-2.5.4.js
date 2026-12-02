@@ -1,7 +1,9 @@
 /*! Derived from https://github.com/openspeedtest/Speed-Test (MIT; see License.md). */
 window.onload = function() {
   var appSVG = document.getElementById("OpenSpeedTest-UI");
-  appSVG.parentNode.replaceChild(appSVG.contentDocument.documentElement, appSVG);
+  var panel = appSVG.contentDocument.documentElement;
+  appSVG.parentNode.replaceChild(panel, appSVG);
+  speedtestSite.mount(panel);
   OpenSpeedTest.Start();
 };
 (function(OpenSpeedTest) {
@@ -850,7 +852,7 @@ window.onload = function() {
       }
     }
     function hiEnter(e) {
-      if (e.key === "Enter") {
+      if (e.key === "Enter" && !(e.target instanceof Element && e.target.closest(".site-switch"))) {
         runTasks();
       }
     }
@@ -979,7 +981,7 @@ window.onload = function() {
           }
         }
         if (Status === "Error") {
-          Show.showStatus("网络错误，请检查网络连接。");
+          Show.showStatus("无法连接测速服务器，请检查当前网络是否能访问所选站点。");
           Show.ConnectionError();
           Status = "busy";
           clearInterval(Engine);

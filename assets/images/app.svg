@@ -212,7 +212,7 @@
 		</symbol>
 		<g>
 			<svg class="Desktop" viewBox="0 0 586 346">
-				<title>校园内网测速</title>
+				<title data-site-title="">校园网络测速</title>
 				<g id="UI-Desk">
 					<use id="mainGaugebg-Desk" class="main-Gaugebg" xlink:href="#mainGaugebg" x="10.28" y="36.11" width="273.94" height="245.39"></use>
 					<use id="mainGaugeBlue-Desk" class="main-GaugeBlue" xlink:href="#mainGaugeBlue" x="10.28" y="36.11" width="273.94" height="245.39"></use>
@@ -308,6 +308,9 @@
 					</use>
 					<use id="nightmode"  class="darkmode" onclick="toggleSkin()" xlink:href="#dark" x="10" y="25" width="30" height="30"></use>
 					<use id="daymode"  class="darkmode" onclick="toggleSkin()" xlink:href="#light" x="10" y="25" width="30" height="30"></use>
+					<foreignObject x="36.5" y="130" width="222" height="72">
+						<nav xmlns="http://www.w3.org/1999/xhtml" class="site-switch" aria-label="切换测速站点"></nav>
+					</foreignObject>
 					<use id="startButtonDesk" class="startButton" xlink:href="#playButton" x="125" y="300.6" width="50.2" height="50.2">
 						<title id="title1">点击此处或按回车键开始测速。</title>
 					</use>
@@ -318,7 +321,7 @@
 				</g>
 			</svg>
 			<svg class="Mobile" viewBox="0 0 295.9 363.3">
-				<title>校园内网测速</title>
+				<title data-site-title="">校园网络测速</title>
 				<g id="UI-Mob">
 					<use id="mainGaugebg-Mob" class="main-Gaugebg" xlink:href="#mainGaugebg" x="11.18" y="12" width="273.94" height="245.39"></use>
 					<use id="mainGaugeBlue-Mob" class="main-GaugeBlue" xlink:href="#mainGaugeBlue" x="11.18" y="12" width="273.94" height="245.39"></use>
@@ -370,6 +373,9 @@
 					<use id="nightmode-Mob"  class="darkmode" onclick="toggleSkin()" xlink:href="#dark" x="10" y="25" width="30" height="30"></use>
 					<use id="daymode-Mob"  class="darkmode" onclick="toggleSkin()" xlink:href="#light" x="10" y="25" width="30" height="30"></use>
 					<use id="deskStartMob" class="deskStart" xlink:href="#mainGaugebg" x="11.18" y="12" width="273.94" height="245.39"></use>
+					<foreignObject x="37" y="106" width="222" height="72">
+						<nav xmlns="http://www.w3.org/1999/xhtml" class="site-switch" aria-label="切换测速站点"></nav>
+					</foreignObject>
 					<use id="startButtonMob" class="startButton" xlink:href="#playButton" x="125" y="280" width="50.2" height="50.2">
 						<title id="title1">点击开始测速。</title>
 					</use>

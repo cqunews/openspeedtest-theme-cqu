@@ -2,8 +2,8 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
-  <title>校园内网测速</title>
-  <meta name="description" content="测试当前设备到校园内网测速服务器的下载速度、上传速度、延迟和抖动。">
+  <title>校园网络测速</title>
+  <meta name="description" content="通过公网、IPv4 内网或 IPv6 内网站点测试下载速度、上传速度、延迟和抖动。">
   <link href="assets/css/app.css" rel="stylesheet" type="text/css" />
   <script> window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches&&(document.head.innerHTML+='<link id="darkmode" rel="stylesheet" href="assets/css/darkmode.css" type="text/css"/>');function getCookieValue(b,a){return(a=document.cookie.match("(^|;)\\s*"+b+"\\s*=\\s*([^;]+)"))?a.pop():""}if("light"===getCookieValue("mode")){var darkStyle=document.getElementById("darkmode");darkStyle&&darkStyle.parentNode.removeChild(darkStyle)}; </script>
   <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -98,7 +98,7 @@
   </script>
 
   <header class="page-header">
-    <h1>校园内网测速</h1>
+    <h1 data-site-title>校园网络测速</h1>
   </header>
   <main class="test-stage" aria-label="测速面板">
     <div id="loading_app" class="spinner" role="status" aria-label="正在加载测速面板">
@@ -110,11 +110,12 @@
   </main>
   <p id="oDoLiveStatus" class="test-status" role="status"></p>
   <footer class="Credits">
-    <p>本测试服务器位于重庆大学科学城校区虎溪校园小剧场，上联出口1Gbps，用于测试您到校园内网服务器的访问速度。</p>
+    <p>本测速服务器位于重庆大学科学城校区虎溪校园小剧场，上联出口 1 Gbps。测速默认使用当前站点，可在仪表盘中央切换站点；访问内网站点需连接校园网，IPv6 站点还需设备具备 IPv6 连通性。</p>
     <p>本站由 重庆大学 学生新闻宣传记者团技术部 维护</p>
     <p class="source-credit">上游源码：<a href="https://github.com/openspeedtest/Speed-Test">OpenSpeedTest</a> · <a href="License.md">MIT 许可证</a></p>
   </footer>
   
+  <script src="assets/js/sites.js"></script>
   <script src="assets/js/app-2.5.4.js"></script>
   <script src="assets/js/darkmode.js"></script>
 
