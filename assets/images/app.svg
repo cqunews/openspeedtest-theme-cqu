@@ -311,16 +311,16 @@
 					<use id="startButtonDesk" class="startButton" xlink:href="#playButton" x="125" y="300.6" width="50.2" height="50.2">
 						<title id="title1">点击此处或按回车键开始测速。</title>
 					</use>
-					<foreignObject x="37.6" y="331" width="222" height="28">
-						<nav xmlns="http://www.w3.org/1999/xhtml" class="site-switch" aria-label="切换测速站点"></nav>
-					</foreignObject>
 					<use id="settingsDesk" class="Startsettings" xlink:href="#settings" x="100" y="260" width="100" height="40">
 						<title id="title1">选项</title>
 					</use>
 					<use class="Desktop" id="ipDesk" xlink:href="#YourIP" x="7" y="70"></use>
 				</g>
+				<foreignObject x="37.6" y="331" width="222" height="28">
+					<nav xmlns="http://www.w3.org/1999/xhtml" class="site-switch" aria-label="切换测速站点"></nav>
+				</foreignObject>
 			</svg>
-			<svg class="Mobile" viewBox="0 0 295.9 363.3">
+			<svg class="Mobile" viewBox="0 0 295.9 402">
 				<title data-site-title="">校园网络测速</title>
 				<g id="UI-Mob">
 					<use id="mainGaugebg-Mob" class="main-Gaugebg" xlink:href="#mainGaugebg" x="11.18" y="12" width="273.94" height="245.39"></use>
@@ -376,14 +376,14 @@
 					<use id="startButtonMob" class="startButton" xlink:href="#playButton" x="125" y="280" width="50.2" height="50.2">
 						<title id="title1">点击开始测速。</title>
 					</use>
-					<foreignObject x="37.6" y="311" width="222" height="28">
-						<nav xmlns="http://www.w3.org/1999/xhtml" class="site-switch" aria-label="切换测速站点"></nav>
-					</foreignObject>
 					<use id="settingsMob" class="Startsettings" xlink:href="#settings" x="100" y="240" width="100" height="40">
 						<title id="title1">选项</title>
 					</use>
 					<use class="Mobile" id="ipMob" xlink:href="#YourIP" x="11" y="49"></use>
 				</g>
+				<foreignObject class="site-switch-mobile" x="37.6" y="311" width="222" height="28">
+					<nav xmlns="http://www.w3.org/1999/xhtml" class="site-switch" aria-label="切换测速站点"></nav>
+				</foreignObject>
 			</svg>
 		</g>
 		<linearGradient id="gradient" x1="0%" y1="0%" x2="0%" y2="100%">

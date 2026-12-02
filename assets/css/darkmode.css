@@ -3,6 +3,7 @@ body {
   color: #f4f7fb;
   --background-overlay: rgba(0, 0, 0, 0.48);
   --site-switch-divider: #a9bfd4;
+  --site-switch-active: #79c5ff;
 }
 .Credits,
 .Credits a:not(:hover) {

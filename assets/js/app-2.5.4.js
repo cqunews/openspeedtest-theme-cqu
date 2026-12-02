@@ -138,7 +138,7 @@ window.onload = function() {
     this.OpenSpeedtest.fade("in", 1000);
   };
   openSpeedtestShow.prototype.userInterface = function() {
-    var Self = this;
+    this.OpenSpeedtest.el.classList.add("has-started");
     this.intro_Desk.fade("out", 1000);
     this.intro_Mob.fade("out", 1000, this.ShowUI());
   };

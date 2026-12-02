@@ -91,14 +91,18 @@ body::before {
 .site-switch {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  font-size: 0.8125rem;
+  font-size: 0.59375rem;
   line-height: 1.25;
   text-align: center;
 }
 
+#OpenSpeedtest.has-started .site-switch-mobile {
+  transform: translateY(60px);
+}
+
 .site-switch > * {
   position: relative;
-  padding: 0.3rem 0;
+  padding: 0.4rem 0;
   color: inherit;
   white-space: nowrap;
 }
@@ -119,6 +123,7 @@ body::before {
 }
 
 .site-switch [aria-current="page"] {
+  color: var(--site-switch-active, #0054b4);
   font-weight: 700;
 }
 
