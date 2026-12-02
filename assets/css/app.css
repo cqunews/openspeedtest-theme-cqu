@@ -64,6 +64,12 @@ body::before {
   text-align: center;
 }
 
+.page-header h1,
+.site-switch {
+  color: #000;
+  text-shadow: 0 0 0.2rem #fff;
+}
+
 .page-header h1 {
   margin: 0;
   font-size: clamp(1.5rem, 4vw, 2rem);
@@ -83,33 +89,51 @@ body::before {
 }
 
 .site-switch {
-  display: flex;
-  justify-content: center;
-  gap: 0.5rem;
-  padding: 0.5rem 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  font-size: 0.8125rem;
+  line-height: 1.25;
+  text-align: center;
 }
 
-.site-switch a {
-  flex: 1;
-  max-width: 5rem;
-  padding: 0.55rem 0.45rem;
-  border: 1px solid #1a63a5;
-  border-radius: 0.5rem;
-  background: #14558f;
-  color: #fff;
-  font-size: 0.875rem;
-  text-align: center;
-  text-decoration: none;
+.site-switch > * {
+  position: relative;
+  padding: 0.3rem 0;
+  color: inherit;
   white-space: nowrap;
 }
 
-.site-switch a:hover {
-  background: #103e69;
+.site-switch > :not(:first-child)::before {
+  content: "";
+  position: absolute;
+  inset-inline-start: 0;
+  top: 50%;
+  width: 0.375rem;
+  height: 0.75rem;
+  box-sizing: border-box;
+  border-block: 1px solid;
+  color: var(--site-switch-divider, #435d74);
+  background: linear-gradient(currentColor, currentColor) center / 1px 100% no-repeat;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.site-switch [aria-current="page"] {
+  font-weight: 700;
+}
+
+.site-switch a {
+  text-decoration: none;
+}
+
+.site-switch a:hover,
+.site-switch a:focus-visible {
+  text-decoration: underline;
 }
 
 .site-switch a:focus-visible {
-  outline: 2px solid #30b4ff;
-  outline-offset: 2px;
+  outline: 2px solid currentColor;
+  outline-offset: -2px;
 }
 
 .test-status {

@@ -643,27 +643,6 @@ window.onload = function() {
         }
       }
     }
-    function isValidHttpUrl(str) {
-      var regex = /(?:https?):\/\/(\w+:?\w*)?(\S+)(:\d+)?(\/|\/([\w#!:.?+=&%!\-\/]))?/;
-      if (!regex.test(str)) {
-        return false;
-      } else {
-        return true;
-      }
-    }
-    if (selectServer) {
-      if (typeof getCommand.host === "string" || typeof getCommand.h === "string") {
-        var severAddress;
-        if (typeof getCommand.host !== "undefined") {
-          severAddress = getCommand.host;
-        } else if (typeof getCommand.h !== "undefined") {
-          severAddress = getCommand.h;
-        }
-        if (isValidHttpUrl(severAddress)) {
-          openSpeedTestServerList = [{ServerName:"Home", Download:severAddress + "/downloading", Upload:severAddress + "/upload", ServerIcon:"DefaultIcon",},];
-        }
-      }
-    }
     var custom = parseInt(getCommand.stress);
     var customS = parseInt(getCommand.s);
     var runStress;
